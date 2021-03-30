@@ -149,14 +149,14 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
         </tr>
         <tr>
             <td></td>
-            <td>Belo Horizonte</td>
-            <td>Gov. Valadares</td>
-            <td>Juiz de Fora</td>
-            <td>Montes Claros</td>
-            <td>Uberlândia</td>
+            <th>Belo Horizonte</th>
+            <th>Gov. Valadares</th>
+            <th>Juiz de Fora</th>
+            <th>Montes Claros</th>
+            <th>Uberlândia</th>
         </tr>
         <tr>
-            <td> Angra dos Reis </td>
+            <th> Angra dos Reis </th>
             <td> 27,65 </td>
             <td> 35,4 </td>
             <td> 14,95 </td>
@@ -164,7 +164,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 47,5 </td>
         </tr>
         <tr>
-            <td> Belford Roxo </td>
+            <th> Belford Roxo </th>
             <td> 21,7 </td>
             <td> 29,4 </td>
             <td> 9 </td>
@@ -172,7 +172,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 47,9 </td>
         </tr>
         <tr>
-            <td> Campinas </td>
+            <th> Campinas </th>
             <td> 29 </td>
             <td> 4,8 </td>
             <td> 26,4 </td>
@@ -180,7 +180,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 24,9 </td>
         </tr>
         <tr>
-            <td> Campos dos Goytacazes </td>
+            <th> Campos dos Goytacazes </th>
             <td> 23,8 </td>
             <td> 23,1 </td>
             <td> 15,15 </td>
@@ -188,7 +188,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 50 </td>
         </tr>
         <tr>
-            <td> Cariacica </td>
+            <th> Cariacica </th>
             <td> 25,75 </td>
             <td> 18,3 </td>
             <td> 23,7 </td>
@@ -196,7 +196,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 41,85 </td>
         </tr>
         <tr>
-            <td> Contagem </td>
+            <th> Contagem </th>
             <td> 1 </td>
             <td> 17,75 </td>
             <td> 13,2 </td>
@@ -204,7 +204,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 26,1 </td>
         </tr>
         <tr>
-            <td> Duque de Caxias </td>
+            <th> Duque de Caxias </th>
             <td> 20,95 </td>
             <td> 28,7 </td>
             <td> 8,25 </td>
@@ -212,7 +212,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 48,5 </td>
         </tr>
         <tr>
-            <td> Guarulhos </td>
+            <th> Guarulhos </th>
             <td> 28,6 </td>
             <td> 43,95 </td>
             <td> 23,1 </td>
@@ -220,7 +220,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 30,1 </td>
         </tr>
         <tr>
-            <td> Linhares </td>
+            <th> Linhares </th>
             <td> 29,05 </td>
             <td> 14,7 </td>
             <td> 29,85 </td>
@@ -228,7 +228,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 55,85 </td>
         </tr>
         <tr>
-            <td> Mauá </td>
+            <th> Mauá </th>
             <td> 30,6 </td>
             <td> 46,25 </td>
             <td> 24,25 </td>
@@ -236,7 +236,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 31,65 </td>
         </tr>
         <tr>
-            <td> Niterói </td>
+            <th> Niterói </th>
             <td> 22,3 </td>
             <td> 30 </td>
             <td> 9,5 </td>
@@ -244,7 +244,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 49,8 </td>
         </tr>
         <tr>
-            <td> Nova Iguaçu </td>
+            <th> Nova Iguaçu </th>
             <td> 22,05 </td>
             <td> 29,8 </td>
             <td> 9,25 </td>
@@ -252,7 +252,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 47,6 </td>
         </tr>
         <tr>
-            <td> Osasco </td>
+            <th> Osasco </th>
             <td> 30,05 </td>
             <td> 45,45 </td>
             <td> 24,65 </td>
@@ -260,7 +260,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 19,3 </td>
         </tr>
         <tr>
-            <td> Ribeirão Preto </td>
+            <th> Ribeirão Preto </th>
             <td> 25,8 </td>
             <td> 41,2 </td>
             <td> 31,5 </td>
@@ -268,7 +268,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 14 </td>
         </tr>
         <tr>
-            <td> Rio de Janeiro </td>
+            <th> Rio de Janeiro </th>
             <td> 22,2 </td>
             <td> 29,25 </td>
             <td> 9,1 </td>
@@ -276,7 +276,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 49,5 </td>
         </tr>
         <tr>
-            <td> Santo André </td>
+            <th> Santo André </th>
             <td> 30 </td>
             <td> 35,75 </td>
             <td> 25,15 </td>
@@ -284,7 +284,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 30,45 </td>
         </tr>
         <tr>
-            <td> São Bernardo do Campo </td>
+            <th> São Bernardo do Campo </th>
             <td> 29,95 </td>
             <td> 45 </td>
             <td> 25,3 </td>
@@ -292,7 +292,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 30,35 </td>
         </tr>
         <tr>
-            <td> São Gonçalo </td>
+            <th> São Gonçalo </th>
             <td> 22,85 </td>
             <td> 29 </td>
             <td> 9,9 </td>
@@ -300,7 +300,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 50,15 </td>
         </tr>
         <tr>
-            <td> São José dos Campos </td>
+            <th> São José dos Campos </th>
             <td> 30,4 </td>
             <td> 31,75 </td>
             <td> 19,5 </td>
@@ -308,7 +308,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 32,45 </td>
         </tr>
         <tr>
-            <td> São Paulo </td>
+            <th> São Paulo </th>
             <td> 29,25 </td>
             <td> 24 </td>
             <td> 23,9 </td>
@@ -316,7 +316,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 29,5 </td>
         </tr>
         <tr>
-            <td> Serra </td>
+            <th> Serra </th>
             <td> 27,2 </td>
             <td> 51 </td>
             <td> 24,4 </td>
@@ -324,7 +324,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 27,4 </td>
         </tr>
         <tr>
-            <td> Sorocaba </td>
+            <th> Sorocaba </th>
             <td> 33,6 </td>
             <td> 23,55 </td>
             <td> 28,5 </td>
@@ -332,7 +332,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 28,85 </td>
         </tr>
         <tr>
-            <td> Uberaba </td>
+            <th> Uberaba </th>
             <td> 24 </td>
             <td> 39,4 </td>
             <td> 36,5 </td>
@@ -340,7 +340,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 4,9 </td>
         </tr>
         <tr>
-            <td> Vila Velha </td>
+            <th> Vila Velha </th>
             <td> 25,45 </td>
             <td> 17,6 </td>
             <td> 22,8 </td>
@@ -348,7 +348,7 @@ Carburettor delivery is outsourced. The Largest Names of Alternative Transport c
             <td> 52,9 </td>
         </tr>
         <tr>
-            <td> Vitória </td>
+            <th> Vitória </th>
             <td> 25,95 </td>
             <td> 17,9 </td>
             <td> 23,8 </td>
